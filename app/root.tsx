@@ -25,6 +25,10 @@ export const links: Route.LinksFunction = () => [
     rel: "stylesheet",
     href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Archivo:wght@400;700&family=Abel&display=swap",
   },
+  {
+    rel: "icon",
+    href: "/logo-blue.png",
+  },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
