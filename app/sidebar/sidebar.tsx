@@ -13,7 +13,7 @@ type SportOption = {
 };
 
 const options: SportOption[] = [
-  { name: "Editor’s Message", href: "/editors-message" },
+  { name: "Message from the Editors", href: "/editors-message" },
   {
     name: "Basketball",
     subOptions: ["Men’s Basketball", "Women’s Basketball"],

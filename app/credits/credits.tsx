@@ -79,6 +79,14 @@ const defaultSections: CreditSection[] = [
     names: ["Chevin Paul Gealone", "Jacob Marcelo"],
   },
   { position: "Branding", names: ["Jacob Marcelo"] },
+  {
+    position: "Digital Development Editor for Design",
+    names: ["Helena Leaño"],
+  },
+  {
+    position: "Digital Development Editor for Technology",
+    names: ["Cheska Huang"],
+  },
   { position: "Designer", names: ["Bel Baylon"] },
   { position: "Developers", names: ["John Jerome Pardo", "Neil Biason"] },
 ];
